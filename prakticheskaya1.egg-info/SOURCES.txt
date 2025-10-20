@@ -1,0 +1,11 @@
+README.md
+pyproject.toml
+games_project_bulankova/__init__.py
+games_project_bulankova/VD_games/__init__.py
+games_project_bulankova/VD_games/scripts/VD_games.py
+games_project_bulankova/VD_games/scripts/VD_main.py
+games_project_bulankova/VD_games/scripts/__init__.py
+prakticheskaya1.egg-info/PKG-INFO
+prakticheskaya1.egg-info/SOURCES.txt
+prakticheskaya1.egg-info/dependency_links.txt
+prakticheskaya1.egg-info/top_level.txt
